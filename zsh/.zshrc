@@ -11,7 +11,7 @@ plugins=(
 )
 
 source $ZSH/oh-my-zsh.sh
-source ~/.zshrc
+source <(fzf --zsh)
 
 alias ls='ls -1 --color'
 
