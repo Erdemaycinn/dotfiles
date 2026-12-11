@@ -7,7 +7,7 @@
   background-color: @background;
   color: @foreground;
   border-radius: 0px;
-  padding 20px
+  padding: 0px;
 }
 
 #tray{
@@ -29,8 +29,68 @@
     color: #ddccbc;
 }
 #tags.hover{
-    color: #cb812a
+    color: #cb812a;
 }
 #tags {
     color: #383532;
+}
+
+
+/* Tray menüsü ana penceresi */
+window.popup,
+menu,
+.menu,
+.context-menu,
+popover,
+popover.background,
+popover > contents {
+    background: none;
+    background-color: #0f0f0f;
+    color: #b4a699;
+    border: 1px solid #383532;
+    border-radius: 0px;
+    padding: 2px;
+    box-shadow: none;
+}
+
+/* Menü içindeki tüm yazılar ve öğeler */
+menu menuitem,
+.menu .menuitem,
+popover modelbutton,
+menuitem {
+    background: none;
+    background-color: transparent;
+    color: #b4a699;
+    border-radius: 0px;
+    padding: 4px 8px;
+    box-shadow: none;
+}
+
+menu menuitem label,
+popover modelbutton label,
+menuitem label,
+menuitem > * {
+    color: #b4a699;
+    font-family: "BlexMono Nerd Font", monospace;
+    font-size: 12px;
+}
+menu {
+  background-color: #0f0f0f;
+  border-color: #383532;
+  border-width: 1px;
+  border: 0px;
+  padding: 4px;
+}
+
+menuitem {
+  background-color: #0f0f0f;
+  color: #b4a699;
+  border: 0px;
+  padding: 6px;
+}
+
+menuitem:hover {
+  background-color: #383532;
+  color: #ddccbc;
+  border: 0px;
 }
