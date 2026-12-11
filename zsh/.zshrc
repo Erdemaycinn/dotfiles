@@ -11,8 +11,7 @@ plugins=(
 )
 
 source $ZSH/oh-my-zsh.sh
-source /usr/share/fzf/key-bindings.zsh
-source /usr/share/fzf/completion.zsh
+source ~/.zshrc
 
 alias ls='ls -1 --color'
 
